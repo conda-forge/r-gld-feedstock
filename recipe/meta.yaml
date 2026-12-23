@@ -3,7 +3,7 @@
 
 package:
   name: r-gld
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aeb2bb7342ec2d425397c8d391be3c399fe897b3992eba42b54cbaf16789768e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
